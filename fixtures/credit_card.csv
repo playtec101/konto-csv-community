@@ -1,0 +1,5 @@
+Buchungstag;Wertstellung;Betrag;Währung;Buchungstext;Exportkategorie;Status;Bankreferenz;Prüfgruppe;Dokumenthinweis;Abrechnungsgruppe
+07.01.2026;;-25,00;EUR;BEISPIEL SUPERMARKT;Beispiel Lebensmittel;gebucht;DEMO-C1;;;DEMO-STATEMENT
+08.01.2026;;-10,00;EUR;BEISPIEL AUSFLUG;Beispiel Freizeit;gebucht;DEMO-C2;;;DEMO-STATEMENT
+08.01.2026;;3,00;EUR;BEISPIEL ERSTATTUNG;Beispiel Gutschrift;gebucht;DEMO-C3;;;DEMO-STATEMENT
+09.01.2026;;32,00;EUR;BEISPIEL KARTENABRECHNUNG;Beispiel Transfer;gebucht;DEMO-C4;DEMO-KARTE;;DEMO-STATEMENT

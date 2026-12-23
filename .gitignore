@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+private/
+reports/
+manifest.local.json
+*.local.json
+*.local.csv

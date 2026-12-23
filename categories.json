@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "household",
+      "parent": null,
+      "label": "Haushaltsausgaben",
+      "type": "group"
+    },
+    {
+      "id": "housing",
+      "parent": "household",
+      "label": "Wohnen",
+      "type": "expense"
+    },
+    {
+      "id": "utilities",
+      "parent": "household",
+      "label": "Nebenkosten",
+      "type": "expense"
+    },
+    {
+      "id": "groceries",
+      "parent": "household",
+      "label": "Lebensmittel",
+      "type": "expense"
+    },
+    {
+      "id": "travel",
+      "parent": "household",
+      "label": "Mobilität und Reisen",
+      "type": "expense"
+    },
+    {
+      "id": "health",
+      "parent": "household",
+      "label": "Gesundheit",
+      "type": "expense"
+    },
+    {
+      "id": "insurance",
+      "parent": "household",
+      "label": "Versicherungen",
+      "type": "expense"
+    },
+    {
+      "id": "communication",
+      "parent": "household",
+      "label": "Kommunikation",
+      "type": "expense"
+    },
+    {
+      "id": "leisure",
+      "parent": "household",
+      "label": "Freizeit",
+      "type": "expense"
+    },
+    {
+      "id": "taxes",
+      "parent": "household",
+      "label": "Steuern und Abgaben",
+      "type": "expense"
+    },
+    {
+      "id": "fees",
+      "parent": "household",
+      "label": "Gebühren",
+      "type": "expense"
+    },
+    {
+      "id": "loan.interest",
+      "parent": "household",
+      "label": "Darlehenszinsen",
+      "type": "expense"
+    },
+    {
+      "id": "income",
+      "parent": null,
+      "label": "Laufende Einnahmen",
+      "type": "income"
+    },
+    {
+      "id": "refunds",
+      "parent": null,
+      "label": "Erstattungen",
+      "type": "refund"
+    },
+    {
+      "id": "capital",
+      "parent": null,
+      "label": "Vermögensbewegungen",
+      "type": "group"
+    },
+    {
+      "id": "savings",
+      "parent": "capital",
+      "label": "Sparen",
+      "type": "savings"
+    },
+    {
+      "id": "investment",
+      "parent": "capital",
+      "label": "Anlagen",
+      "type": "investment"
+    },
+    {
+      "id": "loan.principal",
+      "parent": "capital",
+      "label": "Darlehenstilgung",
+      "type": "principal"
+    },
+    {
+      "id": "loan.special",
+      "parent": "capital",
+      "label": "Sondertilgung",
+      "type": "principal"
+    },
+    {
+      "id": "transfer.internal",
+      "parent": "capital",
+      "label": "Eigene Umbuchung",
+      "type": "transfer"
+    },
+    {
+      "id": "transfer.card_settlement",
+      "parent": "capital",
+      "label": "Kreditkartenabrechnung",
+      "type": "card_settlement"
+    },
+    {
+      "id": "unassigned",
+      "parent": null,
+      "label": "Zu prüfen",
+      "type": "unassigned"
+    }
+  ]
+}

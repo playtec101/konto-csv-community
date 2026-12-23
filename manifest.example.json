@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "categories": "categories.json",
+  "community_rules": "community-rules.json",
+  "local_rules": null,
+  "currency_minor_units": {
+    "EUR": 2,
+    "USD": 2,
+    "JPY": 0,
+    "KWD": 3
+  },
+  "transfer_window_days": 3,
+  "export_category_map": {
+    "Beispiel Mobilität": "travel",
+    "Beispiel Gebühren": "fees",
+    "Beispiel Freizeit": "leisure",
+    "Beispiel Kommunikation": "communication",
+    "Beispiel Versicherung": "insurance"
+  },
+  "sources": [
+    {
+      "source_id": "demo-giro",
+      "path": "fixtures/giro.csv",
+      "account": "DEMO-GIRO",
+      "role": "giro",
+      "sign": "inflow_positive",
+      "encoding": "utf-8-sig",
+      "delimiter": ";",
+      "date_format": "%d.%m.%Y",
+      "decimal_separator": ",",
+      "group_separator": ".",
+      "bank_id_is_genuine": true,
+      "columns": {
+        "booking_date": "Buchungstag",
+        "value_date": "Wertstellung",
+        "amount": "Betrag",
+        "currency": "Währung",
+        "text": "Buchungstext",
+        "original_category": "Exportkategorie",
+        "status": "Status",
+        "bank_id": "Bankreferenz",
+        "reconcile_group": "Prüfgruppe",
+        "document_ref": "Dokumenthinweis",
+        "statement_group": "Abrechnungsgruppe"
+      },
+      "status_values": {
+        "gebucht": "booked",
+        "vorgemerkt": "pending"
+      }
+    },
+    {
+      "source_id": "demo-credit_card",
+      "path": "fixtures/credit_card.csv",
+      "account": "DEMO-CREDIT_CARD",
+      "role": "credit_card",
+      "sign": "inflow_positive",
+      "encoding": "utf-8-sig",
+      "delimiter": ";",
+      "date_format": "%d.%m.%Y",
+      "decimal_separator": ",",
+      "group_separator": ".",
+      "bank_id_is_genuine": true,
+      "columns": {
+        "booking_date": "Buchungstag",
+        "value_date": "Wertstellung",
+        "amount": "Betrag",
+        "currency": "Währung",
+        "text": "Buchungstext",
+        "original_category": "Exportkategorie",
+        "status": "Status",
+        "bank_id": "Bankreferenz",
+        "reconcile_group": "Prüfgruppe",
+        "document_ref": "Dokumenthinweis",
+        "statement_group": "Abrechnungsgruppe"
+      },
+      "status_values": {
+        "gebucht": "booked",
+        "vorgemerkt": "pending"
+      }
+    },
+    {
+      "source_id": "demo-savings",
+      "path": "fixtures/savings.csv",
+      "account": "DEMO-SAVINGS",
+      "role": "savings",
+      "sign": "inflow_positive",
+      "encoding": "utf-8-sig",
+      "delimiter": ";",
+      "date_format": "%d.%m.%Y",
+      "decimal_separator": ",",
+      "group_separator": ".",
+      "bank_id_is_genuine": true,
+      "columns": {
+        "booking_date": "Buchungstag",
+        "value_date": "Wertstellung",
+        "amount": "Betrag",
+        "currency": "Währung",
+        "text": "Buchungstext",
+        "original_category": "Exportkategorie",
+        "status": "Status",
+        "bank_id": "Bankreferenz",
+        "reconcile_group": "Prüfgruppe",
+        "document_ref": "Dokumenthinweis",
+        "statement_group": "Abrechnungsgruppe"
+      },
+      "status_values": {
+        "gebucht": "booked",
+        "vorgemerkt": "pending"
+      }
+    }
+  ]
+}

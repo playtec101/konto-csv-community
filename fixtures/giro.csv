@@ -1,0 +1,16 @@
+Buchungstag;Wertstellung;Betrag;Währung;Buchungstext;Exportkategorie;Status;Bankreferenz;Prüfgruppe;Dokumenthinweis;Abrechnungsgruppe
+05.01.2026;06.01.2026;1.000,00;EUR;BEISPIEL LOHN;Beispiel Einkommen;gebucht;DEMO-G1;;;
+06.01.2026;;-100,00;EUR;BEISPIEL MIETZAHLUNG;Beispiel Wohnen;gebucht;DEMO-G2;;;
+07.01.2026;;-12,34;EUR;BEISPIEL SUPERMARKT;Beispiel Unklar;gebucht;DEMO-G3;;LOKALES-DEMO-DOK;
+08.01.2026;;-50,00;EUR;BEISPIEL EIGENE UMBUCHUNG;Beispiel Transfer;gebucht;DEMO-G4;DEMO-TRANSFER;;
+09.01.2026;;-32,00;EUR;BEISPIEL KARTENABRECHNUNG;Beispiel Transfer;gebucht;DEMO-G5;DEMO-KARTE;;DEMO-STATEMENT
+10.01.2026;;-20,00;EUR;BEISPIEL WERTPAPIERKAUF;Beispiel Anlage;gebucht;DEMO-G6;;;
+11.01.2026;;-40,00;EUR;BEISPIEL DARLEHEN TILGUNG;Beispiel Kredit;gebucht;DEMO-G7;;;
+12.01.2026;;-10,00;EUR;BEISPIEL DARLEHEN ZINS;Beispiel Kredit;gebucht;DEMO-G8;;;
+13.01.2026;;-7,89;EUR;BEISPIEL FAHRT;Beispiel Mobilität;gebucht;DEMO-G9;;;
+14.01.2026;;-9,99;EUR;BEISPIEL PENDING;Beispiel Freizeit;vorgemerkt;DEMO-G10;;;
+15.01.2026;;-3,00;EUR;BEISPIEL EIGENE UMBUCHUNG;Beispiel Transfer;gebucht;DEMO-G11;DEMO-OFFEN;;
+16.01.2026;;-4,00;USD;BEISPIEL FAHRT;Beispiel Mobilität;gebucht;DEMO-G12;;;
+17.01.2026;;-15,00;EUR;BEISPIEL DARLEHEN SONDERTILGUNG;Beispiel Kredit;gebucht;DEMO-G13;;;
+18.01.2026;;2,00;EUR;BEISPIEL ERSTATTUNG;Beispiel Gutschrift;gebucht;DEMO-G14;;;
+01.02.2026;;-5,00;EUR;BEISPIEL SUPERMARKT;Beispiel Unklar;gebucht;DEMO-G15;;;

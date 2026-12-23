@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "rules": [
+    {
+      "rule_id": "demo.groceries",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL SUPERMARKT"
+      ],
+      "text_any": [],
+      "category": "groceries",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL SUPERMARKT",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL SUPERMARKT",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.card.groceries",
+      "priority": 100,
+      "enabled": true,
+      "role": "credit_card",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL SUPERMARKT"
+      ],
+      "text_any": [],
+      "category": "groceries",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "credit_card",
+          "direction": "out",
+          "text": "BEISPIEL SUPERMARKT",
+          "match": true
+        },
+        {
+          "role": "credit_card",
+          "direction": "in",
+          "text": "BEISPIEL SUPERMARKT",
+          "match": false
+        },
+        {
+          "role": "credit_card",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.salary",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "in",
+      "text_all": [
+        "BEISPIEL LOHN"
+      ],
+      "text_any": [],
+      "category": "income",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL LOHN",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL LOHN",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.housing",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL MIETZAHLUNG"
+      ],
+      "text_any": [],
+      "category": "housing",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL MIETZAHLUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL MIETZAHLUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.refund",
+      "priority": 100,
+      "enabled": true,
+      "role": "credit_card",
+      "direction": "in",
+      "text_all": [
+        "BEISPIEL ERSTATTUNG"
+      ],
+      "text_any": [],
+      "category": "refunds",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "credit_card",
+          "direction": "in",
+          "text": "BEISPIEL ERSTATTUNG",
+          "match": true
+        },
+        {
+          "role": "credit_card",
+          "direction": "out",
+          "text": "BEISPIEL ERSTATTUNG",
+          "match": false
+        },
+        {
+          "role": "credit_card",
+          "direction": "in",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.refund.giro",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "in",
+      "text_all": [
+        "BEISPIEL ERSTATTUNG"
+      ],
+      "text_any": [],
+      "category": "refunds",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL ERSTATTUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL ERSTATTUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.investment",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL WERTPAPIERKAUF"
+      ],
+      "text_any": [],
+      "category": "investment",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL WERTPAPIERKAUF",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL WERTPAPIERKAUF",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.principal",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL DARLEHEN"
+      ],
+      "text_any": [
+        "TILGUNG"
+      ],
+      "category": "loan.principal",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL DARLEHEN TILGUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL DARLEHEN TILGUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.special",
+      "priority": 110,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL DARLEHEN",
+        "SONDERTILGUNG"
+      ],
+      "text_any": [],
+      "category": "loan.special",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL DARLEHEN SONDERTILGUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL DARLEHEN SONDERTILGUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.interest",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL DARLEHEN",
+        "ZINS"
+      ],
+      "text_any": [],
+      "category": "loan.interest",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL DARLEHEN ZINS",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL DARLEHEN ZINS",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.own.out",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL EIGENE UMBUCHUNG"
+      ],
+      "text_any": [],
+      "category": "transfer.internal",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL EIGENE UMBUCHUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL EIGENE UMBUCHUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.own.in",
+      "priority": 100,
+      "enabled": true,
+      "role": "savings",
+      "direction": "in",
+      "text_all": [
+        "BEISPIEL EIGENE UMBUCHUNG"
+      ],
+      "text_any": [],
+      "category": "transfer.internal",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "savings",
+          "direction": "in",
+          "text": "BEISPIEL EIGENE UMBUCHUNG",
+          "match": true
+        },
+        {
+          "role": "savings",
+          "direction": "out",
+          "text": "BEISPIEL EIGENE UMBUCHUNG",
+          "match": false
+        },
+        {
+          "role": "savings",
+          "direction": "in",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.card.settlement.out",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL KARTENABRECHNUNG"
+      ],
+      "text_any": [],
+      "category": "transfer.card_settlement",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL KARTENABRECHNUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL KARTENABRECHNUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.card.settlement.in",
+      "priority": 100,
+      "enabled": true,
+      "role": "credit_card",
+      "direction": "in",
+      "text_all": [
+        "BEISPIEL KARTENABRECHNUNG"
+      ],
+      "text_any": [],
+      "category": "transfer.card_settlement",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "credit_card",
+          "direction": "in",
+          "text": "BEISPIEL KARTENABRECHNUNG",
+          "match": true
+        },
+        {
+          "role": "credit_card",
+          "direction": "out",
+          "text": "BEISPIEL KARTENABRECHNUNG",
+          "match": false
+        },
+        {
+          "role": "credit_card",
+          "direction": "in",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    },
+    {
+      "rule_id": "demo.savings",
+      "priority": 100,
+      "enabled": true,
+      "role": "giro",
+      "direction": "out",
+      "text_all": [
+        "BEISPIEL SPARZAHLUNG"
+      ],
+      "text_any": [],
+      "category": "savings",
+      "comment": "Neutraler Beispielmarker; vor produktiver Nutzung mit eigener Exportstruktur gegenprüfen.",
+      "tests": [
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "BEISPIEL SPARZAHLUNG",
+          "match": true
+        },
+        {
+          "role": "giro",
+          "direction": "in",
+          "text": "BEISPIEL SPARZAHLUNG",
+          "match": false
+        },
+        {
+          "role": "giro",
+          "direction": "out",
+          "text": "Anderer fiktiver Text",
+          "match": false
+        }
+      ]
+    }
+  ]
+}
